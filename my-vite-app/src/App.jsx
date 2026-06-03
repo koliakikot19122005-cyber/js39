@@ -4,8 +4,8 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
     
-import deliverySlice from'./component/deliverySlice';
-import store from'./component/store';
+import deliverySlice from'./Redux/deliverySlice';
+import store from'./Redux/store';
 
 function App() {
   return (

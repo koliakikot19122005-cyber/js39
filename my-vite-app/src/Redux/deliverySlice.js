@@ -1,8 +1,8 @@
 import { createSlice } from "@reduxjs/toolkit";
 
 const initialState = {
-  companyName: "Planet Express-ish Delivery",
-  shipName: "Cosmic Rustbucket 3000",
+  companyName: "PhoneTexnik",
+  shipName: "ImportPhone",
   captain: "Captain Nibbly",
   shipStatus: "Waiting for a questionable mission",
   selectedDeliveryId: 1,
@@ -10,36 +10,24 @@ const initialState = {
   deliveries: [
     {
       id: 1,
-      planet: "Mars",
-      packageName: "Emergency Space Pizza",
-      receiver: "Red Planet University",
-      dangerLevel: "Medium",
-      status: "Preparing",
+      planet: "Iphone12",
+      packageName: "Iphone12",
+      receiver: "Green",
+      status: "BY",
     },
     {
       id: 2,
-      planet: "Neptune",
-      packageName: "Frozen Slush Machine",
-      receiver: "Neptune Snow Bar",
-      dangerLevel: "Low",
-      status: "In transit",
+      planet: "Samsung",
+      packageName: "Fold5",
+      status: "New",
     },
     {
       id: 3,
-      planet: "Omicron Persei 8",
-      packageName: "Suspicious Glowing Box",
-      receiver: "Angry Alien Monarch",
-      dangerLevel: "Extreme",
-      status: "Delayed",
+      planet: "POKO",
+      packageName: "X3pro"
+      status: "sail",
     },
-    {
-      id: 4,
-      planet: "Moon Base",
-      packageName: "Crater Donuts",
-      receiver: "Lunar Snack Office",
-      dangerLevel: "Low",
-      status: "Delivered",
-    },
+   
   ],
 };
 
