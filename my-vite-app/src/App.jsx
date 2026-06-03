@@ -3,8 +3,9 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
-    import StatefulCounter from './StatelessMessage';
-import StatelessMessage from './useState';
+    
+import deliverySlice from'./component/deliverySlice';
+import store from'./component/store';
 
 function App() {
   return (
@@ -12,7 +13,7 @@ function App() {
       <StatefulCounter />
 
       <StatelessMessage
-        text="Я Stateless компонент і отримую дані через props"
+        text="Reduxe and Slice"
       />
     </div>
   );
