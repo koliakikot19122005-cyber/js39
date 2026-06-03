@@ -6,16 +6,13 @@ import './App.css'
     
 import deliverySlice from'./Redux/deliverySlice';
 import store from'./Redux/store';
-
+import {Provider} from 'react-redux'
 function App() {
   return (
-    <div>
-      <StatefulCounter />
+   <div>
 
-      <StatelessMessage
-        text="Reduxe and Slice"
-      />
-    </div>
+   </div>
+    
   );
 }
 
